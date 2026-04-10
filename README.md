@@ -1,4 +1,4 @@
-# Vasilii_Kuzmin
+# Vasilii Kuzmin
 ## IT Support Specialist
 
 - Computer setup and configuration
